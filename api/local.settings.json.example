@@ -1,0 +1,19 @@
+{
+  "IsEncrypted": false,
+  "Values": {
+    "AzureWebJobsStorage": "",
+    "FUNCTIONS_WORKER_RUNTIME": "node",
+    "AzureWebJobsFeatureFlags": "EnableWorkerIndexing",
+
+    "DIRECT_LINE_SECRET": "<copy from Copilot Studio > Channels > Direct Line>",
+    "ENTRA_TENANT_ID": "<your tenant id>",
+    "ENTRA_API_CLIENT_ID": "<API app registration client id>",
+    "ENTRA_AUTHORITY_HOST": "login.microsoftonline.com",
+    "ALLOWED_ORIGINS": "http://localhost:5173"
+  },
+  "Host": {
+    "LocalHttpPort": 7071,
+    "CORS": "http://localhost:5173",
+    "CORSCredentials": true
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "agentName": "acme-helpdesk",
+  "displayName": "Acme Helpdesk",
+  "greeting": "Hi! Ask me anything about Acme support.",
+  "theme": {
+    "primary": "#0078D4",
+    "accent": "#005A9E",
+    "logoUrl": "/icons/icon-512.png"
+  },
+  "tokenEndpoint": "/api/directline-token"
+}
